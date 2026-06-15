@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kingfred M Siyanda | Cloud Assignment</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1>WELCOME TO KINGFRED-M-SIYANDA WEBSITE</h1>
+            <p class="subtitle">Exploring the frontiers of Cloud Computing, Containerization, and Modern Web Architecture.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="tag-section">
+            <button class="nav-tag active" onclick="showContent('profile')">Website Profile</button>
+            <button class="nav-tag" onclick="showContent('concepts')">Basic Concepts</button>
+            <button class="nav-tag" onclick="showContent('contact')">Contact Us</button>
+        </section>
+
+        <section class="content-card">
+            <div id="profile" class="tab-content active-content">
+                <h2>Website Profile</h2>
+                <p>Welcome to the official technical showcase for Kingfred M. Siyanda. This platform serves as a practical demonstration of modern DevOps and Cloud infrastructure engineering techniques.</p>
+                <h3>How It Was Built</h3>
+                <p>This deployment utilizes a decoupled frontend approach, styled with custom semantic CSS3 variables and standard HTML5 markup. It is fully containerized using Docker to isolate dependencies and ensure environmental consistency across different host deployment machines. Version control and pipeline tracking are managed entirely through GitHub.</p>
+            </div>
+
+            <div id="concepts" class="tab-content">
+                <h2>Core Infrastructure Concepts</h2>
+                <div class="concept-grid">
+                    <div class="concept-item"><strong>Docker:</strong> A platform that packages applications into isolated environments called containers, ensuring they run identically on any machine.</div>
+                    <div class="concept-item"><strong>GitHub:</strong> A cloud-based hosting service for Git repositories, enabling developers to track code changes and collaborate effectively.</div>
+                    <div class="concept-item"><strong>CSS:</strong> Cascading Style Sheets, used to design, style, and layout the visual elements of a webpage.</div>
+                    <div class="concept-item"><strong>HTML:</strong> HyperText Markup Language, the standard backbone language used to structure web documents.</div>
+                    <div class="concept-item"><strong>dashboard.html:</strong> A dedicated, secure management interface template designed for administrative or backend metric tracking.</div>
+                    <div class="concept-item"><strong>VS Code:</strong> Visual Studio Code, a highly extensible, lightweight source-code editor preferred by modern developers.</div>
+                </div>
+            </div>
+
+            <div id="contact" class="tab-content">
+                <h2>Contact Us</h2>
+                <p>Get in touch for collaborations, network consultations, or cloud deployment inquiries.</p>
+                <div class="contact-list">
+                    <div class="contact-item"><strong>📞 Cell:</strong> 0776511338</div>
+                    <div class="contact-item"><strong>✉️ Email:</strong> <a href="mailto:siyandamkingfred@gmail.com">siyandamkingfred@gmail.com</a></div>
+                    <div class="contact-item"><strong>🌐 Facebook:</strong> <a href="#" target="_blank">King-Tech</a></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created By K.M Siyanda, Cloud Computing Assignment.</p>
+        <p class="copyright">&copy; 2026 All rights Reserved.</p>
+    </footer>
+
+    <script>
+        function showContent(tabId) {
+            // Hide all contents
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.remove('active-content');
+            });
+            // Remove active style from all tags
+            document.querySelectorAll('.nav-tag').forEach(tag => {
+                tag.classList.remove('active');
+            });
+            // Show selected content and activate tag
+            document.getElementById(tabId).classList.add('active-content');
+            event.currentTarget.classList.add('active');
+        }
+    </script>
+</body>
+</html>
